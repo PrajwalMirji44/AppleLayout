@@ -1,0 +1,299 @@
+@font-face {
+    font-family: apple;
+    src: url(./sf-pro-display_regular.woff2);
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: apple;
+    font-weight: 100;
+}
+
+html,
+body {
+    height: 100%;
+    width: 100%;
+
+}
+
+#nav {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    padding-top: 5px;
+    width: 100%;
+    height: 5%;
+    background-color: rgb(27, 26, 26);
+    font-weight: 100px;
+    font-size: 75%;
+    
+
+}
+
+h4 {
+    color: rgb(177, 173, 173);
+
+}
+
+i {
+    color: white;
+
+}
+
+#main {
+   
+    width: 100%;
+    height: 80%;
+    text-align: center;
+    padding: 30px;
+    background-image: url(https://www.apple.com/v/home/ci/images/heroes/iphone-17-pro/hero_iphone_17_pro__bknyzxfk2agi_mediumtall.jpg);
+    background-size: cover;
+    background-position: center -220px;
+  
+
+
+}
+
+#main h1 {
+    color: white;
+    font-size: 50px;
+}
+
+#main h3 {
+    color: white;
+    font-size: 20px;
+    font-weight: 300;
+    padding-bottom: 20px;
+}
+
+#links{
+    display: flex;
+    align-items: centre;
+    justify-content: center;
+    gap: 15px;
+   
+}
+
+
+#links button{
+    
+    border-radius: 50px;
+    padding: 10px 20px;
+
+}
+#first{
+    color: white;
+    background-color: royalblue;
+    border: none;
+}
+
+#sec{
+    
+    color: royalblue;
+    background-color: black;
+    border-color: royalblue;
+    
+}
+
+#sec:hover{
+    color: white;
+    background-color: royalblue;
+    
+}
+
+section{
+    
+    background-color: black;
+}
+#air {
+  background-color: #f5f5f7;
+  color: black;
+  width: 100%;
+  height: 60vh; /* full screen */
+  text-align: center;
+  padding: 40px 20px;
+  background-image: url(https://www.apple.com/v/home/ci/images/heroes/iphone-air/hero_iphone_air__0gxyavihpiqu_largetall.jpg);
+  background-size: cover;
+  background-position: center ;
+
+}
+
+#air h1 {
+  font-size: 50px;
+  
+}
+
+#air h4 {
+  font-size: 20px;
+  color: black;
+  margin-bottom: 20px;
+  
+}
+
+#links2 {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+}
+
+#links2 button {
+  border-radius: 50px;
+  padding: 7px 15px;
+  font-size: 13px;
+}
+
+#first2 {
+  color: white;
+  background-color: royalblue;
+  border: none;
+}
+
+#sec2 {
+  color: royalblue;
+  background-color: transparent;
+  border: 1px solid royalblue;
+}
+
+#sec2:hover {
+  color: white;
+  background-color: royalblue;
+}
+
+#macbook{
+    width: 100%;
+    height: 60vh;
+    background-color: black;
+    color: white;
+    text-align: center;
+    background-image: url(https://www.apple.com/v/home/ci/images/heroes/macbook-pro-m5/hero_macbook_pro_m5__fjgmapbkxo2u_largetall.jpg);
+    background-size: cover;
+    background-position: center;
+
+}
+
+#macbook h1{
+   padding-top: 30px;
+   font-size: 40px;
+   font-weight: bold;
+
+}
+
+#macbook h4{
+   font-size: 20px;
+  color: white;
+  margin-bottom: 15px;
+
+}
+
+#links3{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+  margin-bottom: 10px;
+}
+
+#links3 button{
+    padding: 10px 20px;
+    border-radius: 50px;
+
+}
+#all{
+    height: 100vh;
+    width: 100%;
+    background-color: white;
+    display: flex;
+}
+#watch{
+    height: 60vh;
+    width: 50%;
+    background-color: rgb(237, 234, 234);
+    margin: 10px;
+    margin-right: 0px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    padding-top: 40px;
+    background-image: url(https://www.apple.com/in/home/images/promos/apple-watch-series-11/promo_apple_watch_series_11__b63hxviqvonm_large.jpg);
+    background-size: cover;
+    background-position: center;
+   
+}
+
+
+
+
+#watch i{
+    color: black;
+}
+
+
+
+#watch h1{
+    font-weight: 550;
+    font-size: 20px;
+    
+}
+
+.bold{
+    font-weight: bold;
+}
+#watch h4{
+    font-weight: 500;
+    color: black;
+    margin-top: 5px;
+}
+
+#links4{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px 20px;
+    gap: 12px;
+
+}
+button{
+    padding: 7px 15px;
+    border-radius: 50px;
+    font-size: 10px;
+}
+
+#ipad{
+    height: 60vh;
+    width: 50%;
+    color: white;
+    background-color: black;
+    margin: 10px;
+    text-align: center;
+    padding-top: 30px;
+    font-size: 15px;
+    background-image: url(https://www.apple.com/v/home/ci/images/promos/ipad-pro/promo_ipad_pro__c529dk533k4m_large.jpg);
+    background-size: cover;
+    background-position:center -20px ;
+}
+
+
+#ipad h1{
+    font-weight: bold;
+}
+
+#ipad h4{
+    color: white;
+    margin-bottom: 10px;
+}
+#links5{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+}
+
+
+
+
+
+
+
+
